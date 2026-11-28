@@ -1,0 +1,36 @@
+#include <winver.h>
+#include "resource.h"
+
+IDI_LITEDOCK_APP   ICON    "LiteDock.ico"
+IDR_PNG_APP_ICON   RCDATA  "app_icon.png"
+IDR_PNG_QR_WECHAT  RCDATA  "qr_wechat.png"
+IDR_PNG_QR_ALIPAY  RCDATA  "qr_alipay.png"
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,0
+ PRODUCTVERSION 1,0,0,0
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0x0L
+ FILEOS 0x40004L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404b0"
+        BEGIN
+            VALUE "CompanyName", "CosmicMap"
+            VALUE "FileDescription", "LiteDock - Windows 10/11 Lightweight Frosted Glass Dock"
+            VALUE "FileVersion", "1.0.0.0"
+            VALUE "InternalName", "LiteDock.exe"
+            VALUE "LegalCopyright", "Copyright (C) 2026 CosmicMap"
+            VALUE "OriginalFilename", "LiteDock.exe"
+            VALUE "ProductName", "LiteDock"
+            VALUE "ProductVersion", "1.0.0.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0804, 1200
+    END
+END

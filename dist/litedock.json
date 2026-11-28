@@ -1,0 +1,95 @@
+{
+  "iconSize": 51.0,
+  "magnifyEnabled": true,
+  "magnifyScale": 1.65,
+  "magnifySigma": 110.0,
+  "theme": 2,
+  "glassOpacity": 0.85,
+  "allAppsTransparency": 0.20,
+  "hideTaskbar": true,
+  "hideDockOnFullscreen": true,
+  "autoStart": true,
+  "useMacIcons": true,
+  "showTopBar": true,
+  "topBarReserveSpace": true,
+  "topBarTrayCollapsed": false,
+  "topBarOriginalTrayIcons": true,
+  "showLunarCalendar": true,
+  "doNotDisturb": false,
+  "clearedNotifWatermark": "134403112774928194",
+  "bottomMargin": 8,
+  "ccShowBrightness": true,
+  "ccShowVolume": false,
+  "controlCenterTiles": [
+    "wifi",
+    "bluetooth",
+    "snip",
+    "lock",
+    "screen_off",
+    "desktop_icons"
+  ],
+  "pinned": [
+    {
+      "name": "文件资源管理器",
+      "path": "C:\\WINDOWS\\explorer.exe",
+      "args": "",
+      "appId": "c:\\windows\\explorer.exe"
+    },
+    {
+      "name": "bambu-studio",
+      "path": "C:\\Program Files\\Bambu Studio\\bambu-studio.exe",
+      "args": "",
+      "appId": "c:\\program files\\bambu studio\\bambu-studio.exe"
+    },
+    {
+      "name": "Antigravity",
+      "path": "C:\\Users\\77843\\AppData\\Local\\Programs\\antigravity\\Antigravity.exe",
+      "args": "",
+      "appId": "c:\\users\\77843\\appdata\\local\\programs\\antigravity\\antigravity.exe"
+    },
+    {
+      "name": "ego (lite)",
+      "path": "C:\\Program Files\\Citro Labs\\ego lite\\Application\\ego.exe",
+      "args": "",
+      "appId": "c:\\program files\\citro labs\\ego lite\\application\\ego.exe"
+    },
+    {
+      "name": "微信",
+      "path": "C:\\Program Files\\Tencent\\Weixin\\Weixin.exe",
+      "args": "",
+      "appId": "c:\\program files\\tencent\\weixin\\weixin.exe"
+    },
+    {
+      "name": "WorkBuddy",
+      "path": "C:\\Program Files\\WorkBuddy\\WorkBuddy.exe",
+      "args": "",
+      "appId": "c:\\program files\\workbuddy\\workbuddy.exe"
+    },
+    {
+      "name": "QQ",
+      "path": "C:\\Program Files\\Tencent\\QQNT\\QQ.exe",
+      "args": "",
+      "appId": "c:\\program files\\tencent\\qqnt\\qq.exe"
+    },
+    {
+      "name": "Orca",
+      "path": "C:\\Users\\77843\\AppData\\Local\\Programs\\orca\\Orca.exe",
+      "args": "",
+      "appId": "com.stablyai.orca"
+    },
+    {
+      "name": "FlClash",
+      "path": "C:\\Program Files\\FlClash\\FlClash.exe",
+      "args": "",
+      "appId": "c:\\program files\\flclash\\flclash.exe"
+    }
+  ],
+  "hiddenApps": [
+    "qqextension_mgek679tqnc4e!qqextension.menu"
+  ],
+  "hiddenTrayApps": [
+    "d:\\tools\\winspeedguard\\winspeedguard.exe",
+    "c:\\program files\\lghub\\system_tray\\lghub_system_tray.exe",
+    "d:\\tools\\agy-screenshot\\bin\\snipper.exe"
+  ]
+}
